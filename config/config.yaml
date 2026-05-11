@@ -1,0 +1,28 @@
+# Project Configuration
+project_name: "Tourism & Heritage Analytics"
+version: "1.0.0"
+
+data_generation:
+  start_date: "2019-01-01"
+  end_date: "2024-12-31"
+  num_sites: 55
+  num_tourists: 100000
+  num_visits: 500000
+  regions: ["Middle East", "Europe", "Asia", "Americas", "Africa"]
+  booking_channels: ["Online", "Agency", "Walk-in", "Mobile App", "Corporate"]
+  
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  config: "config"
+  logs: "logs"
+
+database:
+  db_type: "postgresql"
+  host: ${DB_HOST}
+  port: ${DB_PORT}
+  user: ${DB_USER}
+  password: ${DB_PASSWORD}
+  dbname: ${DB_NAME}
+  staging_schema: "staging"
+  dw_schema: "dw"

@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: tourism_dw
+    database: "{{ env_var('DB_NAME') }}"
+    schema: dw
+    tables:
+      - name: dim_site
+      - name: dim_tourist
+      - name: dim_date
+      - name: dim_booking_channel
+      - name: fact_visits
+      - name: fact_revenue
+      - name: fact_satisfaction

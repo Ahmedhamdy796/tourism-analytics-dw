@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data
+data/raw/*.csv
+data/processed/*.csv
+!data/**/.gitkeep
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# Project Logs
+logs/
+
+# IDEs
+.vscode/
+.idea/
+
+# Legacy/Backup
+temp_old/

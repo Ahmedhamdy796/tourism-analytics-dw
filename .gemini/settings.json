@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chorus": {
+      "command": "chorus mcp",
+      "args": []
+    }
+  }
+}

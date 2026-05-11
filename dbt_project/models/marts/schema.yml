@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: fct_daily_site_performance
+    description: "Daily aggregated metrics for each heritage site."
+    columns:
+      - name: date_key
+        tests:
+          - not_null
+      - name: site_id
+        tests:
+          - not_null
+      - name: total_visits
+        tests:
+          - not_null
+
+  - name: dim_tourist_current
+    description: "Current snapshot of all tourists (Latest SCD Type 2 records)."
+    columns:
+      - name: tourist_id
+        tests:
+          - not_null
+          - unique
