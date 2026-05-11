@@ -47,7 +47,7 @@ graph TD
 
 ### 2. Setup
 ```bash
-git clone https://github.com/yourusername/tourism-analytics-dw.git
+git clone https://github.com/Ahmedhamdy796/tourism-analytics-dw.git
 cd tourism-analytics-dw
 pip install -r requirements.txt
 cp .env.example .env # Update with your DB credentials
